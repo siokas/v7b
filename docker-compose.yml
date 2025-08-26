@@ -1,0 +1,6 @@
+services:
+  strategy:
+    build: .
+    container_name: strategy_v7b
+    volumes:
+      - .:/app
